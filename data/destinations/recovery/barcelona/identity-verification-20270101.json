@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-01",
+  "scope": "Identity and published contact/location address only. Not verification of coordinates, itinerary feasibility, opening hours, admission, accessibility, reservations, price or safety. All entries remain blocked for public itineraries.",
+  "records": [
+    {
+      "poi_id": "BCN-GAU-001",
+      "name": "Sagrada Família",
+      "address": "Carrer de Mallorca, 401, 08013 Barcelona, España",
+      "address_kind": "institutional_contact",
+      "source_url": "https://sagradafamilia.org/en/contact"
+    },
+    {
+      "poi_id": "BCN-MOD-001",
+      "name": "Recinte Modernista de Sant Pau",
+      "address": "Carrer de Sant Antoni Maria Claret, 167, 08025 Barcelona, España",
+      "address_kind": "visitor_location",
+      "source_url": "https://santpaubarcelona.org/en/prepara-la-teva-visita/"
+    },
+    {
+      "poi_id": "BCN-MOD-002",
+      "name": "Palau de la Música Catalana",
+      "address": "Carrer del Palau de la Música, 4-6, 08003 Barcelona, España",
+      "address_kind": "visitor_location",
+      "source_url": "https://www.palaumusica.cat/es/como-llegar_1180820"
+    },
+    {
+      "poi_id": "BCN-RAV-002",
+      "name": "MACBA",
+      "address": "Plaça dels Àngels, 1, 08001 Barcelona, España",
+      "address_kind": "institutional_contact",
+      "source_url": "https://www.macba.cat/en/contact/"
+    },
+    {
+      "poi_id": "BCN-RAV-003",
+      "name": "CCCB",
+      "address": "Carrer de Montalegre, 5, 08001 Barcelona, España",
+      "address_kind": "visitor_location",
+      "source_url": "https://www.cccb.org/es/visita"
+    }
+  ]
+}

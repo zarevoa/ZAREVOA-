@@ -1,0 +1,1437 @@
+{
+  "date": "2027-01-01",
+  "scope": "Reconciled historical membership graph; not an operational itinerary or site validation.",
+  "source_reference_counts": {
+    "records": 190,
+    "original_groups": 20,
+    "reconstructed_groups": 15,
+    "missing_references_resolved_structurally": 22,
+    "asymmetrical_references_reconciled": 6
+  },
+  "groups": [
+    {
+      "cluster_id": "BCN-CL-ACTIVE",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-ACT-001"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-ACT-001",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-BORN-RIBERA",
+      "name": "Born / Ribera",
+      "source_logic": "Culture + food + evening",
+      "source_duration_minutes": "300",
+      "source_daypart": "afternoon|evening",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-BOR-001",
+        "BCN-BOR-002",
+        "BCN-BOR-003",
+        "BCN-BOR-004",
+        "BCN-BOR-005",
+        "BCN-NGT-002"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-BOR-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-BOR-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-BOR-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-BOR-004",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-BOR-005",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-NGT-002",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-CIUTADELLA",
+      "name": "Ciutadella",
+      "source_logic": "Family/open-space cluster",
+      "source_duration_minutes": "300",
+      "source_daypart": "morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-ARC-001",
+        "BCN-FAM-001",
+        "BCN-FAM-002"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-ARC-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-FAM-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-FAM-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-DAYTRIP-GAUDI",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-EXC-004"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-EXC-004",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-DAYTRIP-GIRONA",
+      "name": "Girona",
+      "source_logic": "History + photography day",
+      "source_duration_minutes": "600",
+      "source_daypart": "full_day",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-EXC-003"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-EXC-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-DAYTRIP-MONTSERRAT",
+      "name": "Montserrat",
+      "source_logic": "Full day, nature/culture balance by profile",
+      "source_duration_minutes": "480",
+      "source_daypart": "full_day",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-EXC-001"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-EXC-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-DAYTRIP-PENEDES",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-EXC-005"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-EXC-005",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-DAYTRIP-SITGES",
+      "name": "Sitges",
+      "source_logic": "Coast + culture + gastronomy",
+      "source_duration_minutes": "480",
+      "source_daypart": "full_day",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-EXC-002"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-EXC-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-FORUM",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-FOR-001",
+        "BCN-MUS-005"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-FOR-001",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-MUS-005",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-GASTRONOMY",
+      "name": "Gastronomy flexible",
+      "source_logic": "Profile-based food experience",
+      "source_duration_minutes": "210",
+      "source_daypart": "lunch|dinner",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-ACT-002",
+        "BCN-GAS-002"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-ACT-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GAS-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-GLORIES",
+      "name": "Glòries",
+      "source_logic": "Market + design + modern viewpoint",
+      "source_duration_minutes": "270",
+      "source_daypart": "morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-GLR-001",
+        "BCN-MKT-003",
+        "BCN-MUS-003"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GLR-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MKT-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MUS-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-GOTHIC-DEEP",
+      "name": "Gótico profundo",
+      "source_logic": "History-focused walk with micro-POIs",
+      "source_duration_minutes": "300",
+      "source_daypart": "morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-GOT-002",
+        "BCN-GOT-003",
+        "BCN-GOT-004",
+        "BCN-GOT-005",
+        "BCN-GOT-006",
+        "BCN-GOT-007",
+        "BCN-GOT-008",
+        "BCN-MUS-001"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GOT-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GOT-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GOT-004",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GOT-005",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GOT-006",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GOT-007",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GOT-008",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MUS-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-GRACIA-EVENING",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-GRA-002",
+        "BCN-NGT-001"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GRA-002",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-NGT-001",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-GRACIA-GAUDI",
+      "name": "Gaudí + Gràcia",
+      "source_logic": "Gaudí then neighborhood life",
+      "source_duration_minutes": "300",
+      "source_daypart": "morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-GAU-004",
+        "BCN-GAU-005",
+        "BCN-GRA-001"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GAU-004",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GAU-005",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GRA-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-HISTORIC-CENTER",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-GOT-001",
+        "BCN-MOD-002"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GOT-001",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-MOD-002",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-HORTA",
+      "name": "Horta miradores/parques",
+      "source_logic": "Nature / viewpoints / local",
+      "source_duration_minutes": "300",
+      "source_daypart": "morning|sunset",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-PAR-001",
+        "BCN-PAR-002",
+        "BCN-PAR-003"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-PAR-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-PAR-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-PAR-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-LES-CORTS",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-SPR-001"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-SPR-001",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-MODERNISME-EAST",
+      "name": "Modernisme Este",
+      "source_logic": "Sagrada Família + Sant Pau",
+      "source_duration_minutes": "210",
+      "source_daypart": "morning",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-GAU-001",
+        "BCN-MOD-001"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GAU-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MOD-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-MONTJUIC",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-MON-001"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-MON-001",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-MONTJUIC-CULTURE",
+      "name": "Montjuïc cultural",
+      "source_logic": "Museums + architecture",
+      "source_duration_minutes": "300",
+      "source_daypart": "morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-MON-002",
+        "BCN-MON-003",
+        "BCN-MON-007"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-MON-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MON-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MON-007",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-MONTJUIC-EVENING",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-MON-010"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-MON-010",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-MONTJUIC-FAMILY",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-MON-006",
+        "BCN-MON-008"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-MON-006",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-MON-008",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-MONTJUIC-VIEWS",
+      "name": "Montjuïc vistas",
+      "source_logic": "Views + fortress + gardens",
+      "source_duration_minutes": "240",
+      "source_daypart": "afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-MON-004",
+        "BCN-MON-005",
+        "BCN-MON-009"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-MON-004",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MON-005",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MON-009",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-MUSIC",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-MUS-004"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-MUS-004",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-PASSEIG-GRACIA",
+      "name": "Passeig de Gràcia",
+      "source_logic": "Modernisme + boulevard + shopping",
+      "source_duration_minutes": "300",
+      "source_daypart": "morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-EIX-001",
+        "BCN-EIX-002",
+        "BCN-ELB-001",
+        "BCN-GAU-002",
+        "BCN-GAU-003",
+        "BCN-MOD-003",
+        "BCN-MOD-004",
+        "BCN-NGT-003"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-EIX-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-EIX-002",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-ELB-001",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-GAU-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GAU-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MOD-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MOD-004",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-NGT-003",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-PEDRALBES",
+      "name": "Pedralbes",
+      "source_logic": "Quiet culture + gardens",
+      "source_duration_minutes": "210",
+      "source_daypart": "morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-SAR-001",
+        "BCN-SAR-002"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-SAR-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-SAR-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-PHOTOGRAPHY",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-ACT-003"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-ACT-003",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-POBLE-SEC-EVENING",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-GAS-001"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GAS-001",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-POBLENOU",
+      "name": "Poblenou",
+      "source_logic": "Local neighborhood + beach",
+      "source_duration_minutes": "300",
+      "source_daypart": "afternoon|evening",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-POB-001",
+        "BCN-POB-002",
+        "BCN-SEA-006",
+        "BCN-SEA-007"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-POB-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-POB-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-SEA-006",
+          "declared_by_poi": false,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-SEA-007",
+          "declared_by_poi": false,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-RAMBLAS-RAVAL",
+      "name": "Rambla / Raval",
+      "source_logic": "Connector + market + culture",
+      "source_duration_minutes": "270",
+      "source_daypart": "morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-GAU-006",
+        "BCN-MKT-001",
+        "BCN-MUS-002",
+        "BCN-RAM-001",
+        "BCN-RAV-001"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GAU-006",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MKT-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MUS-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-RAM-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-RAV-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-RAVAL-CULTURE",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-RAV-002",
+        "BCN-RAV-003",
+        "BCN-RAV-004"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-RAV-002",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-RAV-003",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-RAV-004",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-SANT-ANTONI",
+      "name": "Sant Antoni",
+      "source_logic": "Market + local vermut",
+      "source_duration_minutes": "150",
+      "source_daypart": "late_morning|afternoon",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-GAS-003",
+        "BCN-MKT-002"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-GAS-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-MKT-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-SEAFRONT",
+      "name": "Frente marítimo",
+      "source_logic": "Waterfront / beach / sunset options",
+      "source_duration_minutes": "300",
+      "source_daypart": "afternoon|evening",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-ACT-004",
+        "BCN-SEA-001",
+        "BCN-SEA-002",
+        "BCN-SEA-003",
+        "BCN-SEA-004",
+        "BCN-SEA-005"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-ACT-004",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-SEA-001",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-SEA-002",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-SEA-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-SEA-004",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-SEA-005",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-SEAFRONT-EAST",
+      "name": null,
+      "source_logic": null,
+      "source_duration_minutes": null,
+      "source_daypart": null,
+      "status": "reconstructed_from_poi_references",
+      "poi_ids": [
+        "BCN-SEA-006",
+        "BCN-SEA-007"
+      ],
+      "source_definition": null,
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-SEA-006",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        },
+        {
+          "poi_id": "BCN-SEA-007",
+          "declared_by_poi": true,
+          "declared_by_group": false
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    },
+    {
+      "cluster_id": "BCN-CL-UPPER-BARCELONA",
+      "name": "Barcelona alta",
+      "source_logic": "Family + views + specialist Gaudí",
+      "source_duration_minutes": "420",
+      "source_daypart": "full_day",
+      "status": "original_definition_with_reconciled_memberships",
+      "poi_ids": [
+        "BCN-FAM-003",
+        "BCN-FAM-004",
+        "BCN-GAU-007"
+      ],
+      "source_definition": "data/destinations/recovery/barcelona/clusters.json",
+      "source_memberships": [
+        {
+          "path": "data/destinations/recovery/barcelona/poi.json"
+        },
+        {
+          "path": "data/destinations/recovery/barcelona/clusters.json"
+        }
+      ],
+      "membership_evidence": [
+        {
+          "poi_id": "BCN-FAM-003",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-FAM-004",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        },
+        {
+          "poi_id": "BCN-GAU-007",
+          "declared_by_poi": true,
+          "declared_by_group": true
+        }
+      ],
+      "executable": false,
+      "operationally_validated": false
+    }
+  ],
+  "missingReferences": [
+    {
+      "poi_id": "BCN-ACT-001",
+      "cluster_id": "BCN-CL-ACTIVE"
+    },
+    {
+      "poi_id": "BCN-ACT-003",
+      "cluster_id": "BCN-CL-PHOTOGRAPHY"
+    },
+    {
+      "poi_id": "BCN-EXC-004",
+      "cluster_id": "BCN-CL-DAYTRIP-GAUDI"
+    },
+    {
+      "poi_id": "BCN-EXC-005",
+      "cluster_id": "BCN-CL-DAYTRIP-PENEDES"
+    },
+    {
+      "poi_id": "BCN-FOR-001",
+      "cluster_id": "BCN-CL-FORUM"
+    },
+    {
+      "poi_id": "BCN-GAS-001",
+      "cluster_id": "BCN-CL-POBLE-SEC-EVENING"
+    },
+    {
+      "poi_id": "BCN-GOT-001",
+      "cluster_id": "BCN-CL-HISTORIC-CENTER"
+    },
+    {
+      "poi_id": "BCN-GRA-002",
+      "cluster_id": "BCN-CL-GRACIA-EVENING"
+    },
+    {
+      "poi_id": "BCN-MOD-002",
+      "cluster_id": "BCN-CL-HISTORIC-CENTER"
+    },
+    {
+      "poi_id": "BCN-MON-001",
+      "cluster_id": "BCN-CL-MONTJUIC"
+    },
+    {
+      "poi_id": "BCN-MON-006",
+      "cluster_id": "BCN-CL-MONTJUIC-FAMILY"
+    },
+    {
+      "poi_id": "BCN-MON-008",
+      "cluster_id": "BCN-CL-MONTJUIC-FAMILY"
+    },
+    {
+      "poi_id": "BCN-MON-010",
+      "cluster_id": "BCN-CL-MONTJUIC-EVENING"
+    },
+    {
+      "poi_id": "BCN-MUS-004",
+      "cluster_id": "BCN-CL-MUSIC"
+    },
+    {
+      "poi_id": "BCN-MUS-005",
+      "cluster_id": "BCN-CL-FORUM"
+    },
+    {
+      "poi_id": "BCN-NGT-001",
+      "cluster_id": "BCN-CL-GRACIA-EVENING"
+    },
+    {
+      "poi_id": "BCN-RAV-002",
+      "cluster_id": "BCN-CL-RAVAL-CULTURE"
+    },
+    {
+      "poi_id": "BCN-RAV-003",
+      "cluster_id": "BCN-CL-RAVAL-CULTURE"
+    },
+    {
+      "poi_id": "BCN-RAV-004",
+      "cluster_id": "BCN-CL-RAVAL-CULTURE"
+    },
+    {
+      "poi_id": "BCN-SEA-006",
+      "cluster_id": "BCN-CL-SEAFRONT-EAST"
+    },
+    {
+      "poi_id": "BCN-SEA-007",
+      "cluster_id": "BCN-CL-SEAFRONT-EAST"
+    },
+    {
+      "poi_id": "BCN-SPR-001",
+      "cluster_id": "BCN-CL-LES-CORTS"
+    }
+  ],
+  "poiOnlyReferences": [
+    {
+      "poi_id": "BCN-EIX-002",
+      "cluster_id": "BCN-CL-PASSEIG-GRACIA"
+    },
+    {
+      "poi_id": "BCN-ELB-001",
+      "cluster_id": "BCN-CL-PASSEIG-GRACIA"
+    },
+    {
+      "poi_id": "BCN-NGT-002",
+      "cluster_id": "BCN-CL-BORN-RIBERA"
+    },
+    {
+      "poi_id": "BCN-NGT-003",
+      "cluster_id": "BCN-CL-PASSEIG-GRACIA"
+    }
+  ],
+  "groupOnlyReferences": [
+    {
+      "poi_id": "BCN-SEA-006",
+      "cluster_id": "BCN-CL-POBLENOU"
+    },
+    {
+      "poi_id": "BCN-SEA-007",
+      "cluster_id": "BCN-CL-POBLENOU"
+    }
+  ]
+}
