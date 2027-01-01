@@ -1,0 +1,287 @@
+{
+  "source": "ZAREVOA_Paquete_Sincronizacion_GitHub_v0.1 (documento de trabajo, 28-09-2026)",
+  "fecha": "2026-09-28",
+  "status": "catalogo_reportado_no_implementacion",
+  "rules": [
+    {
+      "id": "compact_walkable_city",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "seasonal_beach_weight",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "desert_overnight",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "route_module",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "mountain_weather_dependency",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "wine_experience",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "time_sensitive_experience",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "heat_sensitive_schedule",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "island_transfer_penalty",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "wildlife_time_window",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "crowd_sensitive_destination",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "destination_density_limit",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "journey_as_experience",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "road_surface_time",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "remote_area_buffer",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "wildlife_probability",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "event_timing_dependency",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "community_cultural_protocol",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "protected_landscape_pacing",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "altitude_acclimatization",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "trek_recovery_day",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "monsoon_dependency",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "seasonal_wildlife_movement",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "water_land_safari_balance",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "island_access_matrix",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "protected_area_booking_dependency",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "urban_nature_seasonal_switch",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "migration_spatial_seasonality",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "physical_difficulty_gate",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "low_density_distance_model",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "experience_without_POI",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "capital_right_sizing",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "altitude_sequence_optimizer",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "surface_condition_transform",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "biodiversity_activity_window",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "live_access_override",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "route_value_density",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "river_state_dependency",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "permit_criticality",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "expedition_failure_buffer",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "scenic_route_stop_budget",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "regional_weather_partition",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "permit_location_binding",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "alternate_gateway_optimizer",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "compact_country_mode",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "thermal_daypart_optimizer",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "heritage_complex_graph",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "driver_fatigue_budget",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "microdistrict_personality_match",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "site_depth_allocator",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "archipelago_transfer_penalty",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "ecosystem_access_model",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "terrain_access_modifier",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "high_speed_network_rebase",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "biodiversity_microregion_match",
+      "implemented": null,
+      "enabled": false
+    },
+    {
+      "id": "cultural_context_gate",
+      "implemented": null,
+      "enabled": false
+    }
+  ]
+}

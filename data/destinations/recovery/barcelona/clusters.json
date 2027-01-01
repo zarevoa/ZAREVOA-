@@ -1,0 +1,182 @@
+[
+  {
+    "cluster_id": "BCN-CL-MODERNISME-EAST",
+    "name": "Modernisme Este",
+    "poi_ids": "BCN-GAU-001|BCN-MOD-001",
+    "logic": "Sagrada Família + Sant Pau",
+    "ideal_duration_minutes": "210",
+    "best_time_of_day": "morning",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-PASSEIG-GRACIA",
+    "name": "Passeig de Gràcia",
+    "poi_ids": "BCN-EIX-001|BCN-GAU-002|BCN-MOD-003|BCN-MOD-004|BCN-GAU-003",
+    "logic": "Modernisme + boulevard + shopping",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-GRACIA-GAUDI",
+    "name": "Gaudí + Gràcia",
+    "poi_ids": "BCN-GAU-004|BCN-GAU-005|BCN-GRA-001",
+    "logic": "Gaudí then neighborhood life",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-GOTHIC-DEEP",
+    "name": "Gótico profundo",
+    "poi_ids": "BCN-GOT-002|BCN-GOT-003|BCN-GOT-004|BCN-GOT-005|BCN-GOT-006|BCN-GOT-007|BCN-GOT-008|BCN-MUS-001",
+    "logic": "History-focused walk with micro-POIs",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-BORN-RIBERA",
+    "name": "Born / Ribera",
+    "poi_ids": "BCN-BOR-001|BCN-BOR-002|BCN-BOR-003|BCN-BOR-004|BCN-BOR-005",
+    "logic": "Culture + food + evening",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "afternoon|evening",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-RAMBLAS-RAVAL",
+    "name": "Rambla / Raval",
+    "poi_ids": "BCN-RAM-001|BCN-MKT-001|BCN-GAU-006|BCN-RAV-001|BCN-MUS-002",
+    "logic": "Connector + market + culture",
+    "ideal_duration_minutes": "270",
+    "best_time_of_day": "morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-SEAFRONT",
+    "name": "Frente marítimo",
+    "poi_ids": "BCN-SEA-001|BCN-SEA-002|BCN-SEA-003|BCN-SEA-004|BCN-SEA-005|BCN-ACT-004",
+    "logic": "Waterfront / beach / sunset options",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "afternoon|evening",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-MONTJUIC-CULTURE",
+    "name": "Montjuïc cultural",
+    "poi_ids": "BCN-MON-002|BCN-MON-003|BCN-MON-007",
+    "logic": "Museums + architecture",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-MONTJUIC-VIEWS",
+    "name": "Montjuïc vistas",
+    "poi_ids": "BCN-MON-004|BCN-MON-005|BCN-MON-009",
+    "logic": "Views + fortress + gardens",
+    "ideal_duration_minutes": "240",
+    "best_time_of_day": "afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-CIUTADELLA",
+    "name": "Ciutadella",
+    "poi_ids": "BCN-ARC-001|BCN-FAM-001|BCN-FAM-002",
+    "logic": "Family/open-space cluster",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-UPPER-BARCELONA",
+    "name": "Barcelona alta",
+    "poi_ids": "BCN-FAM-003|BCN-FAM-004|BCN-GAU-007",
+    "logic": "Family + views + specialist Gaudí",
+    "ideal_duration_minutes": "420",
+    "best_time_of_day": "full_day",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-HORTA",
+    "name": "Horta miradores/parques",
+    "poi_ids": "BCN-PAR-001|BCN-PAR-002|BCN-PAR-003",
+    "logic": "Nature / viewpoints / local",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "morning|sunset",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-GLORIES",
+    "name": "Glòries",
+    "poi_ids": "BCN-MKT-003|BCN-GLR-001|BCN-MUS-003",
+    "logic": "Market + design + modern viewpoint",
+    "ideal_duration_minutes": "270",
+    "best_time_of_day": "morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-POBLENOU",
+    "name": "Poblenou",
+    "poi_ids": "BCN-POB-001|BCN-POB-002|BCN-SEA-006|BCN-SEA-007",
+    "logic": "Local neighborhood + beach",
+    "ideal_duration_minutes": "300",
+    "best_time_of_day": "afternoon|evening",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-SANT-ANTONI",
+    "name": "Sant Antoni",
+    "poi_ids": "BCN-MKT-002|BCN-GAS-003",
+    "logic": "Market + local vermut",
+    "ideal_duration_minutes": "150",
+    "best_time_of_day": "late_morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-PEDRALBES",
+    "name": "Pedralbes",
+    "poi_ids": "BCN-SAR-001|BCN-SAR-002",
+    "logic": "Quiet culture + gardens",
+    "ideal_duration_minutes": "210",
+    "best_time_of_day": "morning|afternoon",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-GASTRONOMY",
+    "name": "Gastronomy flexible",
+    "poi_ids": "BCN-ACT-002|BCN-GAS-002",
+    "logic": "Profile-based food experience",
+    "ideal_duration_minutes": "210",
+    "best_time_of_day": "lunch|dinner",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-DAYTRIP-MONTSERRAT",
+    "name": "Montserrat",
+    "poi_ids": "BCN-EXC-001",
+    "logic": "Full day, nature/culture balance by profile",
+    "ideal_duration_minutes": "480",
+    "best_time_of_day": "full_day",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-DAYTRIP-SITGES",
+    "name": "Sitges",
+    "poi_ids": "BCN-EXC-002",
+    "logic": "Coast + culture + gastronomy",
+    "ideal_duration_minutes": "480",
+    "best_time_of_day": "full_day",
+    "ejecutable": false
+  },
+  {
+    "cluster_id": "BCN-CL-DAYTRIP-GIRONA",
+    "name": "Girona",
+    "poi_ids": "BCN-EXC-003",
+    "logic": "History + photography day",
+    "ideal_duration_minutes": "600",
+    "best_time_of_day": "full_day",
+    "ejecutable": false
+  }
+]
