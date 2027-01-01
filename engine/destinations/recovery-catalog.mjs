@@ -10,6 +10,7 @@ export const RECOVERY_FILES = Object.freeze({
   bcn: "barcelona/poi.json",
   groups: "barcelona/clusters.json",
   identity: "barcelona/identity-verification-20270101.json",
+  supplemental: "reports-20261207-10-18-19.json",
 });
 
 function requireData(ok, message) {
@@ -87,29 +88,31 @@ const weightingFields = ["culture","architecture","gastronomy","beach","nightlif
 const riskFields = ["coordinates","access","hours","price","availability","transport","safety"];
 function candidate(row, type, identity, groupMembership) {
   const bcn = type === "bcn";
+  const supplemental = type === "supplemental";
   const id = bcn ? row.poi_id : row.id;
-  const name = bcn ? row.name : row.nombre;
-  const minutes = bcn ? row.duration_ideal_minutes : row.duracion_estimada_min;
+  const name = bcn || supplemental ? row.name : row.nombre;
+  const minutes = supplemental ? row.estimated_minutes : bcn ? row.duration_ideal_minutes : row.duracion_estimada_min;
   requireData(idText(id) && idText(name), "Missing POI identity");
-  requireData(Number.isFinite(minutes) && minutes > 0, "Invalid historical duration: " + id);
+  requireData((Number.isFinite(minutes) && minutes > 0) || (supplemental && minutes === null), "Invalid historical duration: " + id);
   // Do not promote the source's prototype_validated or historical labels to an operational verdict.
-  const refs = [{path: basePath + (bcn ? RECOVERY_FILES.bcn : RECOVERY_FILES.weekly), record_id: id, status: "historical"}];
+  const refs = [{path: basePath + (supplemental ? RECOVERY_FILES.supplemental : bcn ? RECOVERY_FILES.bcn : RECOVERY_FILES.weekly), record_id: id, status: supplemental ? "recovered_conversation_report" : "historical", ...(supplemental ? {report_utc:row.source_report_utc,original_artifact_verified:false} : {})}];
   if (identity) refs.push({url: identity.source_url, checked_on: identity.checked_on, status: "identity_and_address_only"});
   return {
     id, type: bcn ? row.type : "poi",
-    country: row.iso2,
+    country: supplemental ? row.country_code : row.iso2,
+    country_code_type: supplemental ? row.code_type : "ISO2",
     region: null,
     city: bcn && row.zone !== "Outside Barcelona" ? "Barcelona" : null,
-    zone: bcn ? row.zone : row.ciudad_zona,
+    zone: bcn || supplemental ? row.zone : row.ciudad_zona,
     name,
     geo: {lat: null, lng: null, address: identity?.address ?? null, address_kind: identity?.address_kind ?? null, google_place_id: null},
-    tags: bcn ? split(row.categories) : [row.categoria],
+    tags: supplemental ? [] : bcn ? split(row.categories) : [row.categoria],
     profile_weights: bcn ? Object.fromEntries(weightingFields.map(k => [k, row[k] ?? null])) : {},
-    typical_duration: {minutes, status: "historical_estimate"},
+    typical_duration: {minutes, status: minutes === null ? "not_reported" : "historical_estimate"},
     access_state: "unverified",
     dependencies: [],
     seasonal_rules: [],
-    capacity_loads: {historical_intensity: bcn ? row.physical_intensity : row.exigencia},
+    capacity_loads: {historical_intensity: supplemental ? row.historical_intensity : bcn ? row.physical_intensity : row.exigencia},
     friction_effects: {},
     pricing: {amount: null, currency: null, historical_band: bcn ? row.budget_band : null},
     source_refs: refs,
@@ -124,10 +127,18 @@ function candidate(row, type, identity, groupMembership) {
   };
 }
 
-export function buildRecoveryCatalog({inventory, weekly, modules, bcn, groups, identity}) {
+export function buildRecoveryCatalog({inventory, weekly, modules, bcn, groups, identity, supplemental}) {
   const iso = indexed(inventory?.paises, "iso2", "Inventory");
   const bcnId = indexed(bcn, "poi_id", "Barcelona POIs");
   const weekId = indexed(weekly, "id", "Weekly POIs");
+  const supplementalRows = supplemental?.records ?? [];
+  indexed(supplementalRows, "id", "Supplemental report rows");
+  const specialCodes = new Set((inventory.destinos_especiales ?? []).map(r=>r.codigo));
+  for (const row of supplementalRows) {
+    requireData((row.code_type === "ISO2" && iso.has(row.country_code)) || (row.code_type === "special_non_iso" && row.country_code === "XK" && specialCodes.has(row.country_code)), "Unknown or mislabeled supplemental country");
+    requireData(idText(row.zone) && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(row.source_report_utc) && row.source_type === "recovered_conversation_report" && row.original_artifact_verified === false, "Invalid recovered report provenance");
+    requireData(row.historical_intensity === null || ["Baja","Media","Alta"].includes(row.historical_intensity), "Invalid reported intensity");
+  }
   const reconciliation = reconcileBarcelonaGroups(bcn, groups);
   const memberIndex = new Map();
   for (const group of reconciliation.groups) for (const p of group.poi_ids) {
@@ -141,10 +152,11 @@ export function buildRecoveryCatalog({inventory, weekly, modules, bcn, groups, i
   }
   const records = [
     ...weekly.map(row => candidate(row, "weekly", null, [])),
+    ...supplementalRows.map(row => candidate(row, "supplemental", null, [])),
     ...bcn.map(row => candidate(row, "bcn", identityById.has(row.poi_id) ? {...identityById.get(row.poi_id), checked_on: identity.date} : null, memberIndex.get(row.poi_id) ?? [])),
   ];
   const allIds = indexed(records, "id", "Normalized candidates");
-  for (const row of records) requireData(iso.has(row.country), "Unknown country " + row.country);
+  for (const row of records) requireData(iso.has(row.country) || (row.country_code_type === "special_non_iso" && row.country === "XK"), "Unknown country " + row.country);
   for (const p of bcn) for (const id of split(p.compatible_poi_ids)) requireData(bcnId.has(id), "Unknown compatible POI " + id);
   indexed(modules, "id", "Itinerary modules");
   const normalizedModules = modules.map(m => {

@@ -23,3 +23,7 @@ Pendientes históricos: Asia AF, KP, PS, SY, YE; América AG, BS, CU, DO, SV, HT
 Ejecutar `python3 scripts/validate-destination-recovery.py` desde la raíz. Valida identificadores, referencias de módulos, integridad de archivos originales, concordancia de conteos, clasificación, bloqueo de publicación y catálogo de reglas no activas. Las referencias faltantes de Barcelona son alertas conocidas; si aparecen otras, la prueba falla.
 
 Próximo lote: recuperar originales restantes, eliminar duplicidades por identificadores y geografía, normalizar al contrato DestinationObject (id, type, country, region, city, name, geo, tags, profile_weights, typical_duration, access_state, dependencies, seasonal_rules, capacity_loads, friction_effects, pricing, confidence, source_refs, last_verified). Integrar el catálogo en una rama de pruebas, comprobar ubicación, accesos, horarios, seguridad, trayectos, límites por ritmo y regresiones. Mantener los registros no validados fuera del planificador y presentar PR con ruta y hash de commit; publicar solo tras validación y aprobación. No tocar el flujo de despliegue de producción.
+
+## Actualización posterior del 1 de enero
+
+La recuperación adicional por filas de conversación cubre los informes 7–10 y 18–19 de diciembre (86 registros). Las cifras anteriores describen el corte inicial; los paquetes originales siguen sin localizarse. Para el nuevo corte, 276 candidatos y 115/127 Estados con evidencia histórica, ver [RECUPERACION-INFORMES-2027-01-01.md](RECUPERACION-INFORMES-2027-01-01.md). No equivale a integración productiva.

@@ -11,10 +11,10 @@ const copy = () => structuredClone(files);
 test("loads actual checked-in sources via injected loader", async () => {
   assert.deepEqual(await loadRecoveryCatalog(read), catalog);
 });
-test("190 unique candidates across 15 ISO countries and 11 modules", () => {
-  assert.equal(catalog.records.length,190);
-  assert.equal(new Set(catalog.records.map(p=>p.id)).size,190);
-  assert.equal(new Set(catalog.records.map(p=>p.country)).size,15);
+test("276 unique candidates across 26 ISO countries, Kosovo separately, and 11 modules", () => {
+  assert.equal(catalog.records.length,276);
+  assert.equal(new Set(catalog.records.map(p=>p.id)).size,276);
+  assert.equal(new Set(catalog.records.map(p=>p.country)).size,27);
   assert.equal(catalog.modules.length,11);
 });
 test("schema includes all DestinationObject contract fields", () => {
@@ -23,7 +23,7 @@ test("schema includes all DestinationObject contract fields", () => {
 });
 test("source historical estimated durations, pricing and confidence are not operational facts", () => {
   for (const p of catalog.records) {
-    assert.equal(p.typical_duration.status, "historical_estimate");
+    assert.equal(p.typical_duration.status, p.typical_duration.minutes === null ? "not_reported" : "historical_estimate");
     assert.equal(p.geo.lat,null); assert.equal(p.geo.lng,null);
     assert.equal(p.geo.google_place_id,null);
     assert.equal(p.pricing.amount,null);
@@ -86,7 +86,8 @@ test("5 verified identity/address entries are distinct and not marked operationa
 test("country query is scoped, no guessing for missing country and no scope contamination", () => {
   assert.equal(getCandidates(catalog,"ES").length,89);
   assert.equal(getCandidates(catalog,"BT").length,9);
-  assert.equal(getCandidates(catalog,"AF").length,0);
+  assert.equal(getCandidates(catalog,"AF").length,4);
+  assert.equal(getCandidates(catalog,"KP").length,0);
   assert.throws(()=>getCandidates(catalog,"spain"), /ISO2/);
   const list=getCandidates(catalog,"ES");list[0].name="mutated";
   assert.notEqual(getCandidates(catalog,"ES")[0].name,"mutated");
@@ -124,4 +125,65 @@ test("reject unverified identity substitution", () => {
 test("reject negative historical duration", () => {
   const v=copy();v.weekly[0].duracion_estimada_min=-10;
   assert.throws(()=>buildRecoveryCatalog(v),/Invalid historical duration/);
+});
+
+test("six recovered conversations add 86 traceable rows, including 8 special XK records", () => {
+  const rows=files.supplemental.records;
+  assert.equal(rows.length,86);
+  assert.equal(rows.filter(r=>r.code_type==="special_non_iso").length,8);
+  assert.equal(new Set(rows.map(r=>r.country_code)).size,12);
+  const reportCounts=Object.fromEntries(files.supplemental.reports.map(r=>[r.date,r.recovered_rows]));
+  assert.deepEqual(reportCounts,{"2026-12-07":15,"2026-12-08":16,"2026-12-09":17,"2026-12-10":17,"2026-12-18":10,"2026-12-19":11});
+  for (const report of files.supplemental.reports) {
+    const matched=rows.filter(r=>r.source_report_utc===report.source_report_utc);
+    assert.equal(matched.length,report.recovered_rows);
+    assert.deepEqual([...new Set(matched.map(r=>r.country_code))],report.countries);
+    assert.equal(report.original_artifact_verified,false);
+  }
+  const recovered=catalog.records.filter(r=>r.source_refs[0].status==="recovered_conversation_report");
+  assert.equal(recovered.length,86);
+  for(const p of recovered) {
+    const row=rows.find(r=>r.id===p.id);
+    assert.equal(p.source_refs[0].report_utc,row.source_report_utc);
+    assert.equal(p.source_refs[0].original_artifact_verified,false);
+    assert.equal(p.typical_duration.minutes,row.estimated_minutes);
+    assert.equal(p.capacity_loads.historical_intensity,row.historical_intensity);
+  }
+  assert.equal(getCandidates(catalog,"XK").length,8);
+  assert.equal(recovered.filter(r=>r.typical_duration.minutes===null).length,1);
+  assert.equal(recovered.find(r=>r.typical_duration.minutes===null).name,"Archipiélago");
+  assert.equal(rows.filter(r=>r.historical_intensity===null).length,16);
+  assert.equal(new Set(catalog.records.map(r=>JSON.stringify([r.country,r.zone,r.name].map(v=>String(v).normalize("NFC").toLowerCase())))).size,276);
+});
+test("new evidence overlay is derived without changing historical inventory", () => {
+  const index=files.supplemental.evidence_overlay;
+  assert.equal(index.identified_before,111);
+  assert.equal(index.identified_after,115);
+  for(const [continent,info] of Object.entries(index.priority_regions)) {
+    const pending=files.inventory.paises.filter(r=>r.continente===continent && r.estado_evidencia==="sin_evidencia_localizada");
+    const codes=new Set(files.supplemental.records.map(r=>r.country_code));
+    const added=pending.filter(r=>codes.has(r.iso2)).map(r=>r.iso2);
+    assert.deepEqual(info.additional_report_evidence,added);
+    assert.deepEqual(info.pending,pending.filter(r=>!codes.has(r.iso2)).map(r=>r.iso2));
+    assert.equal(info.identified_with_supplement,info.previously_identified+added.length);
+  }
+});
+test("supplement cannot promote unverified rows or mislabel Kosovo",()=>{
+  const v=copy();v.supplemental.records[0].approved_for_publication=true;
+  v.supplemental.records[0].operationally_verified=true;
+  const c=buildRecoveryCatalog(v);
+  assert.ok(c.records.every(r=>!r.approved_for_publication&&!r.executable));
+  assert.deepEqual(getPublicItineraryCandidates(c),[]);
+  const bad=copy();bad.supplemental.records.find(r=>r.country_code==="XK").code_type="ISO2";
+  assert.throws(()=>buildRecoveryCatalog(bad),/mislabeled supplemental country/);
+});
+test("invalid supplemental date, intensity, duration and duplicate ID are rejected",()=>{
+  const bad=copy();bad.supplemental.records[0].source_report_utc="unknown";
+  assert.throws(()=>buildRecoveryCatalog(bad),/provenance/);
+  const bad2=copy();bad2.supplemental.records[0].historical_intensity="unverified claim";
+  assert.throws(()=>buildRecoveryCatalog(bad2),/intensity/);
+  const bad3=copy();bad3.supplemental.records[0].estimated_minutes=-1;
+  assert.throws(()=>buildRecoveryCatalog(bad3),/duration/);
+  const bad4=copy();bad4.supplemental.records.push(bad4.supplemental.records[0]);
+  assert.throws(()=>buildRecoveryCatalog(bad4),/duplicate/);
 });
