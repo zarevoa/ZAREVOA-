@@ -1,0 +1,42 @@
+[
+  {
+    "codigo": "SAFETY",
+    "descripcion": "Bloquear publicación sin validar seguridad regional",
+    "implementada": null
+  },
+  {
+    "codigo": "ACCESS",
+    "descripcion": "Comprobar aperturas, permisos y accesibilidad",
+    "implementada": null
+  },
+  {
+    "codigo": "LOCAL",
+    "descripcion": "Impedir combinaciones sin transporte verificado",
+    "implementada": null
+  },
+  {
+    "codigo": "PACE",
+    "descripcion": "Incorporar descansos, comidas y desplazamientos",
+    "implementada": null
+  },
+  {
+    "codigo": "WEATHER",
+    "descripcion": "Validar temperaturas y condiciones ambientales",
+    "implementada": null
+  },
+  {
+    "codigo": "BORDER",
+    "descripcion": "Verificar requisitos legales de cruces fronterizos",
+    "implementada": null
+  },
+  {
+    "codigo": "DEDUP",
+    "descripcion": "Evitar duplicidades entre complejos y componentes",
+    "implementada": null
+  },
+  {
+    "codigo": "PERMIT",
+    "descripcion": "Exigir autorizaciones para zonas restringidas",
+    "implementada": null
+  }
+]

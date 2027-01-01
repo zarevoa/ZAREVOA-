@@ -1,0 +1,86 @@
+[
+  {
+    "fecha": "2026-12-11",
+    "iso2": [
+      "SA",
+      "QA"
+    ],
+    "poi_recuperados": 16,
+    "archivo_original": "ZAREVOA_2026-12-11_SA_QA.zip",
+    "archivo_original_verificado": false,
+    "ejecucion_registrada": "completed",
+    "jornadas_reportadas": null
+  },
+  {
+    "fecha": "2026-12-12",
+    "iso2": [
+      "KZ",
+      "CY"
+    ],
+    "poi_recuperados": 16,
+    "archivo_original": "ZAREVOA_2026-12-12_KZ_CY.zip",
+    "archivo_original_verificado": false,
+    "ejecucion_registrada": "completed",
+    "jornadas_reportadas": null
+  },
+  {
+    "fecha": "2026-12-13",
+    "iso2": [
+      "BT",
+      "BH"
+    ],
+    "poi_recuperados": 17,
+    "archivo_original": "ZAREVOA_2026-12-13_BT_BH.zip",
+    "archivo_original_verificado": false,
+    "ejecucion_registrada": "completed",
+    "jornadas_reportadas": null
+  },
+  {
+    "fecha": "2026-12-14",
+    "iso2": [
+      "PK",
+      "BD"
+    ],
+    "poi_recuperados": 16,
+    "archivo_original": "ZAREVOA_2026-12-14_PK_BD.zip",
+    "archivo_original_verificado": false,
+    "ejecucion_registrada": "completed",
+    "jornadas_reportadas": 12
+  },
+  {
+    "fecha": "2026-12-15",
+    "iso2": [
+      "IL",
+      "LB"
+    ],
+    "poi_recuperados": 13,
+    "archivo_original": "ZAREVOA_2026-12-15_IL_LB.zip",
+    "archivo_original_verificado": false,
+    "ejecucion_registrada": "completed",
+    "jornadas_reportadas": 13
+  },
+  {
+    "fecha": "2026-12-16",
+    "iso2": [
+      "MM",
+      "TM"
+    ],
+    "poi_recuperados": 11,
+    "archivo_original": "ZAREVOA_2026-12-16_MM_TM.zip",
+    "archivo_original_verificado": false,
+    "ejecucion_registrada": "completed",
+    "jornadas_reportadas": 11
+  },
+  {
+    "fecha": "2026-12-17",
+    "iso2": [
+      "IR",
+      "IQ"
+    ],
+    "poi_recuperados": 12,
+    "archivo_original": "ZAREVOA_2026-12-17_IR_IQ.zip",
+    "archivo_original_verificado": false,
+    "ejecucion_registrada": "completed",
+    "jornadas_reportadas": 11
+  }
+]

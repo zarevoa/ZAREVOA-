@@ -1,0 +1,22 @@
+{
+  "source": "ZAREVOA_auditoria_2026-12-11_al_17.zip",
+  "source_sha256": "0c971746a0fc49981908304f9a94bf3697610db01276bdf2ee19aed095dec7d2",
+  "original_reconstruction_manifest": {
+    "inventario.json": "0117583e462745eeab84ba0d12750d270acd78e3a1ce6934ed221e1d2e09818f",
+    "lugares_11_17.json": "aab3732cef6ddc49983b9ec86c0e2afc7ddc86b8767f0d6a2933a3d569cafacf",
+    "reglas_engine_reportadas.json": "71f88592676336aa47313128ef0cfb867017f6c58c1303998992ce412cbd130f",
+    "jornadas_reportadas.json": "c19c8676e211f52a2cdb83940dd547e7dfe7c02fbeef450429918e177b9b2463",
+    "modulos_17.json": "8e38558117d17f4bdb7550e00d81dbcedb82db6c64e1120eb2f76fce1ca1c200",
+    "auditoria.json": "d69260db727d9b1a71bacded8927eba1a0fba083e18c9386b9450bf4836108a1",
+    "informe.md": "249e929f22995d2fb122833fdd5fb81632b3233cba8e51da4bcb322ff4c49bfc"
+  },
+  "original_daily_packages_verified": 0,
+  "notes": [
+    "Paquetes originales no disponibles; identificadores reconstruidos, no originales.",
+    "No se recuperaron jornadas completas del 11 al 16; solo conteos donde constan.",
+    "No se verificaron individualmente fuentes primarias ni condiciones operativas de POI en esta auditoría.",
+    "No se probó Engine ni se acreditó integración por país.",
+    "101 POI de la semana reconstruidos; 166 acumulados del 7 al 17 reportados, no recontados desde ZIP."
+  ],
+  "sanitized": "jornadas_reportadas.json omite identificadores internos de ejecución; los cuatro conjuntos restantes se conservan byte a byte."
+}

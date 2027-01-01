@@ -1,0 +1,2756 @@
+{
+  "schema_version": 1,
+  "recovered_on": "2027-01-01",
+  "coverage_window": {
+    "start": "2026-10-01",
+    "end": "2026-11-30"
+  },
+  "source": "Recovered historical conversation report excerpts; not original files. Only historical statements, not independent factual verification.",
+  "notes": [
+    "No sum of reported counts is a unique POI count. Approximations, cumulative snapshots, repeats and October 2 duplicate hold remain separate.",
+    "Country codes are canonical ISO2 for indexing the reports. Prior scope uses 127-country classification; non-priority historical reports are archival only, no new Africa/Oceania expansion.",
+    "Named mentions in a separate file are not original POI rows, may contain multiple sites, zones, experiences, generic titles, and aliases."
+  ],
+  "summary": {
+    "report_days": 61,
+    "report_days_with_named_mentions": 15,
+    "report_days_metadata_only": 46,
+    "reported_count_exact_days": 54,
+    "reported_count_qualified_days": 7,
+    "reported_archive_names": 53,
+    "original_archives_recovered": 0,
+    "distinct_country_codes_in_reports": 82,
+    "country_codes_in_priority_inventory": 59,
+    "countries_with_repeat_reports": 37,
+    "named_mentions": 658,
+    "countries_with_named_mentions": 20,
+    "reported_circuit_summaries": 31,
+    "rule_labels_recovered": 20,
+    "rule_labels_already_in_baseline": 0,
+    "report_theme_summaries": 14,
+    "normalized_candidates_existing": 276,
+    "normalized_candidates_new": 0
+  },
+  "priority_overlay": {
+    "prior": 115,
+    "now": 119,
+    "regions": {
+      "Europa": {
+        "total": 44,
+        "prior_evidence_count": 44,
+        "additional_report_evidence": [],
+        "identified_with_oct_nov": 44,
+        "pending": []
+      },
+      "Asia": {
+        "total": 48,
+        "prior_evidence_count": 47,
+        "additional_report_evidence": [],
+        "identified_with_oct_nov": 47,
+        "pending": [
+          "KP"
+        ]
+      },
+      "América": {
+        "total": 35,
+        "prior_evidence_count": 24,
+        "additional_report_evidence": [
+          "BS",
+          "DO",
+          "SV",
+          "NI"
+        ],
+        "identified_with_oct_nov": 28,
+        "pending": [
+          "AG",
+          "CU",
+          "HT",
+          "HN",
+          "JM",
+          "VC",
+          "VE"
+        ]
+      }
+    }
+  },
+  "reports": [
+    {
+      "date": "2026-10-01",
+      "source_report_utc": "2026-10-01T19:53:25Z",
+      "country_codes": [
+        "OM",
+        "UY",
+        "AL"
+      ],
+      "reported_daily_places": null,
+      "reported_daily_places_qualifier": "~80",
+      "reported_zones": null,
+      "reported_zones_qualifier": "~22",
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": null,
+      "reported_rule_labels": [
+        "seasonal_identity_switch",
+        "gateway_directionality",
+        "scenic_route_value"
+      ],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-02",
+      "source_report_utc": "2026-10-02T19:37:44Z",
+      "country_codes": [
+        "MG",
+        "BA",
+        "LA"
+      ],
+      "reported_daily_places": null,
+      "reported_daily_places_qualifier": ">75",
+      "reported_zones": 22,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": null,
+      "reported_rule_labels": [
+        "remote_access_chain",
+        "thematic_density_control",
+        "route_as_experience"
+      ],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": "Historically reported as later discarded for duplication; preserve report but do not count as new expansion.",
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "reported_metadata_duplicate_hold",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-03",
+      "source_report_utc": "2026-10-03T19:54:06Z",
+      "country_codes": [
+        "BE",
+        "NL",
+        "CH"
+      ],
+      "reported_daily_places": null,
+      "reported_daily_places_qualifier": ">90",
+      "reported_zones": null,
+      "reported_zones_qualifier": "~20",
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": null,
+      "reported_rule_labels": [
+        "heritage_city_depth",
+        "mobility_mode_as_profile",
+        "mountain_network_dependency"
+      ],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-04",
+      "source_report_utc": "2026-10-04T19:23:43Z",
+      "country_codes": [
+        "RW",
+        "MK",
+        "EE"
+      ],
+      "reported_daily_places": null,
+      "reported_daily_places_qualifier": ">70",
+      "reported_zones": 19,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": null,
+      "reported_rule_labels": [
+        "permit_anchor",
+        "lake_circuit_optimizer",
+        "seasonal_destination_weight"
+      ],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-05",
+      "source_report_utc": "2026-10-05T19:42:33Z",
+      "country_codes": [
+        "GH",
+        "SK",
+        "LT"
+      ],
+      "reported_daily_places": null,
+      "reported_daily_places_qualifier": ">75",
+      "reported_zones": null,
+      "reported_zones_qualifier": "~20",
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": null,
+      "reported_rule_labels": [
+        "historical_emotional_pacing",
+        "vertical_transport_dependency",
+        "gateway_transport_choice"
+      ],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-06",
+      "source_report_utc": "2026-10-06T19:17:15Z",
+      "country_codes": [
+        "GY",
+        "KG",
+        "MW"
+      ],
+      "reported_daily_places": null,
+      "reported_daily_places_qualifier": ">75",
+      "reported_zones": null,
+      "reported_zones_qualifier": "~21",
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": null,
+      "reported_rule_labels": [
+        "access_reliability_score",
+        "administrative_dependency",
+        "experience_substitution"
+      ],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-07",
+      "source_report_utc": "2026-10-07T19:56:24Z",
+      "country_codes": [
+        "CI",
+        "MD"
+      ],
+      "reported_daily_places": null,
+      "reported_daily_places_qualifier": "55–60",
+      "reported_zones": null,
+      "reported_zones_qualifier": "~14",
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": null,
+      "reported_rule_labels": [
+        "cultural_process_value",
+        "consumption_transport_conflict"
+      ],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-08",
+      "source_report_utc": "2026-10-08T19:57:07Z",
+      "country_codes": [
+        "PY",
+        "BG"
+      ],
+      "reported_daily_places": 90,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 20,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-08_PY_BG.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "PY": 42,
+        "BG": 48
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-09",
+      "source_report_utc": "2026-10-09T19:44:57Z",
+      "country_codes": [
+        "DK",
+        "MU"
+      ],
+      "reported_daily_places": 90,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 19,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-09_DK_MU.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 25,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-10",
+      "source_report_utc": "2026-10-10T19:24:02Z",
+      "country_codes": [
+        "BZ",
+        "TN"
+      ],
+      "reported_daily_places": 93,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 20,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 6,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-10_BZ_TN.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "BZ": 41,
+        "TN": 52
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-11",
+      "source_report_utc": "2026-10-11T19:54:09Z",
+      "country_codes": [
+        "IE",
+        "UG"
+      ],
+      "reported_daily_places": 90,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 17,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": null,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-11_IE_UG.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-12",
+      "source_report_utc": "2026-10-12T19:58:32Z",
+      "country_codes": [
+        "RS",
+        "SC"
+      ],
+      "reported_daily_places": 89,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 8,
+      "reported_circuit_count": 4,
+      "reported_archive_name": null,
+      "reported_rule_labels": [],
+      "country_counts": {
+        "RS": 49,
+        "SC": 40
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 36,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-13",
+      "source_report_utc": "2026-10-13T19:27:34Z",
+      "country_codes": [
+        "PL",
+        "KZ"
+      ],
+      "reported_daily_places": 109,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 18,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 6,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-13_PL_KZ.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "PL": 58,
+        "KZ": 51
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 4,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-14",
+      "source_report_utc": "2026-10-14T19:51:00Z",
+      "country_codes": [
+        "BN",
+        "SR"
+      ],
+      "reported_daily_places": 85,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 14,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 7,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-14_BN_SR.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "BN": 43,
+        "SR": 42
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 4,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-15",
+      "source_report_utc": "2026-10-15T20:10:37Z",
+      "country_codes": [
+        "NL",
+        "DO"
+      ],
+      "reported_daily_places": 111,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 17,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 9,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-15_NL_DO.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "NL": 51,
+        "DO": 60
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 48,
+      "recovered_circuit_summaries": 2,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-16",
+      "source_report_utc": "2026-10-16T19:24:58Z",
+      "country_codes": [
+        "LU",
+        "ZM"
+      ],
+      "reported_daily_places": 93,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 17,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 10,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-16_LU_ZM.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-17",
+      "source_report_utc": "2026-10-17T20:08:33Z",
+      "country_codes": [
+        "MT",
+        "TJ"
+      ],
+      "reported_daily_places": 96,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 17,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 10,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-17_MT_TJ.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "MT": 49,
+        "TJ": 47
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 42,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-18",
+      "source_report_utc": "2026-10-18T20:10:06Z",
+      "country_codes": [
+        "BT",
+        "QA"
+      ],
+      "reported_daily_places": 96,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 15,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 11,
+      "reported_circuit_count": 5,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-18_BT_QA.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "BT": 48,
+        "QA": 48
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": "Five circuits described in recovered country-level excerpts; not verified itineraries.",
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 5,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-19",
+      "source_report_utc": "2026-10-19T19:20:37Z",
+      "country_codes": [
+        "ZW",
+        "TT"
+      ],
+      "reported_daily_places": 108,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 18,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 11,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-19_ZW_TT.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-20",
+      "source_report_utc": "2026-10-20T20:10:13Z",
+      "country_codes": [
+        "SV",
+        "LS"
+      ],
+      "reported_daily_places": 100,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 18,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-20_SV_LS.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "SV": 52,
+        "LS": 48
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 48,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-21",
+      "source_report_utc": "2026-10-21T20:09:17Z",
+      "country_codes": [
+        "CV",
+        "RO"
+      ],
+      "reported_daily_places": 104,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-21_CV_RO.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 32,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-22",
+      "source_report_utc": "2026-10-22T19:51:57Z",
+      "country_codes": [
+        "HU",
+        "NI"
+      ],
+      "reported_daily_places": 102,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 17,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 13,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-22_HU_NI.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "HU": 54,
+        "NI": 48
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": "A later summary named Slovakia inconsistently; original dated report confirms Hungary/Nicaragua, 54+48.",
+      "recovered_named_mentions": 79,
+      "recovered_circuit_summaries": 2,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-23",
+      "source_report_utc": "2026-10-23T20:11:15Z",
+      "country_codes": [
+        "IN",
+        "BB"
+      ],
+      "reported_daily_places": 99,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 17,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 14,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-23_IN_BB.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "IN": 51,
+        "BB": 48
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-24",
+      "source_report_utc": "2026-10-24T20:04:35Z",
+      "country_codes": [
+        "TL",
+        "KM"
+      ],
+      "reported_daily_places": 93,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 15,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-24_TL_KM.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-25",
+      "source_report_utc": "2026-10-25T19:15:23Z",
+      "country_codes": [
+        "SE",
+        "ST"
+      ],
+      "reported_daily_places": 91,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 14,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 15,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-25_SE_ST.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 29,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-26",
+      "source_report_utc": "2026-10-26T19:31:24Z",
+      "country_codes": [
+        "GB",
+        "MV"
+      ],
+      "reported_daily_places": 125,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 20,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 15,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-26_GB_MV.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "GB": 82,
+        "MV": 43
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 52,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-27",
+      "source_report_utc": "2026-10-27T19:43:13Z",
+      "country_codes": [
+        "BN",
+        "MW"
+      ],
+      "reported_daily_places": 102,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 19,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 18,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-27_BN_MW.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-28",
+      "source_report_utc": "2026-10-28T19:23:12Z",
+      "country_codes": [
+        "PY",
+        "CV"
+      ],
+      "reported_daily_places": 90,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 17,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 18,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-28_PY_CV.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-29",
+      "source_report_utc": "2026-10-29T19:13:43Z",
+      "country_codes": [
+        "WS",
+        "BJ"
+      ],
+      "reported_daily_places": 79,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 14,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 17,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-29_WS_BJ.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-10-30",
+      "source_report_utc": "2026-10-30T19:13:33Z",
+      "country_codes": [
+        "DE",
+        "BS"
+      ],
+      "reported_daily_places": 115,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 19,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 19,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-30_DE_BS.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "DE": 63,
+        "BS": 52
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 95,
+      "recovered_circuit_summaries": 2,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-10-31",
+      "source_report_utc": "2026-10-31T19:56:12Z",
+      "country_codes": [
+        "FI",
+        "UZ"
+      ],
+      "reported_daily_places": 108,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 18,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 20,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-10-31_FI_UZ.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "FI": 60,
+        "UZ": 48
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-01",
+      "source_report_utc": "2026-11-01T19:20:14Z",
+      "country_codes": [
+        "IE",
+        "SG"
+      ],
+      "reported_daily_places": 115,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 19,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 18,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-01_IE_SG.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "IE": 62,
+        "SG": 53
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-02",
+      "source_report_utc": "2026-11-02T20:08:06Z",
+      "country_codes": [
+        "MX",
+        "CH"
+      ],
+      "reported_daily_places": 119,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 19,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 20,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-02_MX_CH.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-03",
+      "source_report_utc": "2026-11-03T19:13:29Z",
+      "country_codes": [
+        "SI",
+        "UY"
+      ],
+      "reported_daily_places": 90,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 18,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 8,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-03_SI_UY.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "SI": 45,
+        "UY": 45
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-04",
+      "source_report_utc": "2026-11-04T19:48:59Z",
+      "country_codes": [
+        "EE",
+        "LV"
+      ],
+      "reported_daily_places": 82,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 8,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-04_EE_LV.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "EE": 41,
+        "LV": 41
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-05",
+      "source_report_utc": "2026-11-05T19:55:15Z",
+      "country_codes": [
+        "GE",
+        "LT"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 10,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-05_GE_LT.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-06",
+      "source_report_utc": "2026-11-06T19:32:40Z",
+      "country_codes": [
+        "SK",
+        "AM"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 10,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-06_SK_AM.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-07",
+      "source_report_utc": "2026-11-07T19:14:05Z",
+      "country_codes": [
+        "MN",
+        "RW"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 10,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-07_MN_RW.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-08",
+      "source_report_utc": "2026-11-08T19:35:51Z",
+      "country_codes": [
+        "BW",
+        "NP"
+      ],
+      "reported_daily_places": 95,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 19,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-08_BW_NP.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-09",
+      "source_report_utc": "2026-11-09T19:44:57Z",
+      "country_codes": [
+        "NA",
+        "AL"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": null,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-09_NA_AL.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-10",
+      "source_report_utc": "2026-11-10T19:53:59Z",
+      "country_codes": [
+        "OM",
+        "SN"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-10_OM_SN.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-11",
+      "source_report_utc": "2026-11-11T19:45:33Z",
+      "country_codes": [
+        "MD",
+        "MK"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-11_MD_MK.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-12",
+      "source_report_utc": "2026-11-12T19:21:01Z",
+      "country_codes": [
+        "UZ",
+        "KG"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-12_UZ_KG.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-13",
+      "source_report_utc": "2026-11-13T19:34:50Z",
+      "country_codes": [
+        "ME",
+        "BA"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-13_ME_BA.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-14",
+      "source_report_utc": "2026-11-14T19:40:46Z",
+      "country_codes": [
+        "SI",
+        "LA"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-14_SI_LA.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-15",
+      "source_report_utc": "2026-11-15T19:19:22Z",
+      "country_codes": [
+        "MG",
+        "MU"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-15_MG_MU.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-16",
+      "source_report_utc": "2026-11-16T19:09:17Z",
+      "country_codes": [
+        "GE",
+        "EE"
+      ],
+      "reported_daily_places": 80,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 16,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-16_GE_EE.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-17",
+      "source_report_utc": "2026-11-17T19:51:03Z",
+      "country_codes": [
+        "AM",
+        "LT"
+      ],
+      "reported_daily_places": 60,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 12,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-17_AM_LT.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-18",
+      "source_report_utc": "2026-11-18T19:14:05Z",
+      "country_codes": [
+        "LV",
+        "RW"
+      ],
+      "reported_daily_places": 60,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 12,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-18_LV_RW.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-19",
+      "source_report_utc": "2026-11-19T19:22:10Z",
+      "country_codes": [
+        "PY",
+        "MN"
+      ],
+      "reported_daily_places": 60,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 12,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-19_PY_MN.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-20",
+      "source_report_utc": "2026-11-20T19:21:32Z",
+      "country_codes": [
+        "GH",
+        "NP"
+      ],
+      "reported_daily_places": 60,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 12,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-20_GH_NP.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-21",
+      "source_report_utc": "2026-11-21T19:12:19Z",
+      "country_codes": [
+        "AL",
+        "SN"
+      ],
+      "reported_daily_places": 48,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 8,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-21_AL_SN.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-22",
+      "source_report_utc": "2026-11-22T19:26:06Z",
+      "country_codes": [
+        "OM",
+        "UY"
+      ],
+      "reported_daily_places": 48,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 8,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 8,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_2026-11-22_OM_UY.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-23",
+      "source_report_utc": "2026-11-23T19:23:40Z",
+      "country_codes": [
+        "NA",
+        "UZ"
+      ],
+      "reported_daily_places": 48,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 8,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-23_NA_UZ.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-24",
+      "source_report_utc": "2026-11-24T19:39:36Z",
+      "country_codes": [
+        "JO",
+        "BN"
+      ],
+      "reported_daily_places": 60,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 10,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-24_JO_BN.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "JO": 30,
+        "BN": 30
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 60,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-25",
+      "source_report_utc": "2026-11-25T19:22:14Z",
+      "country_codes": [
+        "TG",
+        "LS"
+      ],
+      "reported_daily_places": 28,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 7,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_2026-11-25_TG_LS.zip",
+      "reported_rule_labels": [],
+      "country_counts": null,
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": null
+    },
+    {
+      "date": "2026-11-26",
+      "source_report_utc": "2026-11-26T19:17:45Z",
+      "country_codes": [
+        "ZM",
+        "BZ"
+      ],
+      "reported_daily_places": 48,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 8,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": null,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_2026-11-26_ZM_BZ.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "ZM": 24,
+        "BZ": 24
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 17,
+      "recovered_circuit_summaries": 4,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-27",
+      "source_report_utc": "2026-11-27T20:04:42Z",
+      "country_codes": [
+        "GY",
+        "BB"
+      ],
+      "reported_daily_places": 48,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 10,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-27_GY_BB.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "GY": 24,
+        "BB": 24
+      },
+      "reported_cumulative_places": null,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": null,
+      "recovered_named_mentions": 38,
+      "recovered_circuit_summaries": 4,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-28",
+      "source_report_utc": "2026-11-28T19:19:17Z",
+      "country_codes": [
+        "TT",
+        "KW"
+      ],
+      "reported_daily_places": 54,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 10,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": null,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-28_TT_KW.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "TT": 24,
+        "KW": 30
+      },
+      "reported_cumulative_places": 142,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": "Daily count 54; global reported snapshot of 142 is separate.",
+      "recovered_named_mentions": 19,
+      "recovered_circuit_summaries": 0,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-29",
+      "source_report_utc": "2026-11-29T19:21:41Z",
+      "country_codes": [
+        "DM",
+        "GD"
+      ],
+      "reported_daily_places": 30,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 10,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-29_DM_GD.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "DM": 15,
+        "GD": 15
+      },
+      "reported_cumulative_places": 180,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": "Daily country breakdown 15+15=30; accumulated report 180 vs previous 142 (difference 38) conflicts with daily sum; retain both, do not reconcile by inventing. Excerpts also include 18+20 named mentions, not the same granularity as 15+15 records; no synthetic mapping to original IDs.",
+      "recovered_named_mentions": 38,
+      "recovered_circuit_summaries": 4,
+      "status": "partial_named_evidence_recovered",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    },
+    {
+      "date": "2026-11-30",
+      "source_report_utc": "2026-11-30T19:15:29Z",
+      "country_codes": [
+        "GA",
+        "GQ"
+      ],
+      "reported_daily_places": 27,
+      "reported_daily_places_qualifier": null,
+      "reported_zones": 10,
+      "reported_zones_qualifier": null,
+      "reported_rule_count": 12,
+      "reported_circuit_count": 4,
+      "reported_archive_name": "ZAREVOA_expansion_2026-11-30_GA_GQ.zip",
+      "reported_rule_labels": [],
+      "country_counts": {
+        "GA": 15,
+        "GQ": 12
+      },
+      "reported_cumulative_places": 207,
+      "source_type": "recovered_conversation_report",
+      "original_archive_verified": false,
+      "original_dataset_recovered": false,
+      "operationally_verified": false,
+      "approved_for_publication": false,
+      "notes": "Daily 15+12=27; cumulative snapshot 207. Prior report may differ in timestamp; source date used from recovered 19:15:29 UTC passage.",
+      "recovered_named_mentions": 0,
+      "recovered_circuit_summaries": 0,
+      "status": "report_metadata_only",
+      "country_counts_method": "reported_or_derived_from_lot_total"
+    }
+  ],
+  "country_report_index": [
+    {
+      "country_code": "AL",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-01",
+        "2026-11-09",
+        "2026-11-21"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "AM",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-06",
+        "2026-11-17"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BA",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-02",
+        "2026-11-13"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BB",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-23",
+        "2026-11-27"
+      ],
+      "named_mentions": 21,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BE",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-03"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BG",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-08"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BJ",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-29"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BN",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-14",
+        "2026-10-27",
+        "2026-11-24"
+      ],
+      "named_mentions": 30,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BS",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-30"
+      ],
+      "named_mentions": 52,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BT",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-18"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BW",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-11-08"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "BZ",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-10",
+        "2026-11-26"
+      ],
+      "named_mentions": 17,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "CH",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-03",
+        "2026-11-02"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "CI",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-07"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "CV",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-21",
+        "2026-10-28"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "DE",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-30"
+      ],
+      "named_mentions": 43,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "DK",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-09"
+      ],
+      "named_mentions": 25,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "DM",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-29"
+      ],
+      "named_mentions": 18,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "DO",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-15"
+      ],
+      "named_mentions": 48,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "EE",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-04",
+        "2026-11-04",
+        "2026-11-16"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "FI",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-31"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "GA",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-11-30"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "GB",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-26"
+      ],
+      "named_mentions": 52,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "GD",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-29"
+      ],
+      "named_mentions": 20,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "GE",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-05",
+        "2026-11-16"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "GH",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-05",
+        "2026-11-20"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "GQ",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-11-30"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "GY",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-06",
+        "2026-11-27"
+      ],
+      "named_mentions": 17,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "HU",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-22"
+      ],
+      "named_mentions": 41,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "IE",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-11",
+        "2026-11-01"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "IN",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-23"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "JO",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-24"
+      ],
+      "named_mentions": 30,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "KG",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-06",
+        "2026-11-12"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "KM",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-24"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "KW",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-28"
+      ],
+      "named_mentions": 19,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "KZ",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-13"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "LA",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-02",
+        "2026-11-14"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "LS",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-20",
+        "2026-11-25"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "LT",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-05",
+        "2026-11-05",
+        "2026-11-17"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "LU",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-16"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "LV",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-04",
+        "2026-11-18"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MD",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-07",
+        "2026-11-11"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "ME",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-13"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MG",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-02",
+        "2026-11-15"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MK",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-04",
+        "2026-11-11"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MN",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-07",
+        "2026-11-19"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MT",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-17"
+      ],
+      "named_mentions": 42,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MU",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-09",
+        "2026-11-15"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MV",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-26"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MW",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-06",
+        "2026-10-27"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "MX",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-02"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "NA",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-11-09",
+        "2026-11-23"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "NI",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-22"
+      ],
+      "named_mentions": 38,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "NL",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-03",
+        "2026-10-15"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "NP",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-08",
+        "2026-11-20"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "OM",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-01",
+        "2026-11-10",
+        "2026-11-22"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "PL",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-13"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "PY",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-08",
+        "2026-10-28",
+        "2026-11-19"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "QA",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-18"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "RO",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-21"
+      ],
+      "named_mentions": 32,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "RS",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-12"
+      ],
+      "named_mentions": 36,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "RW",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-04",
+        "2026-11-07",
+        "2026-11-18"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "SC",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-12"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "SE",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-25"
+      ],
+      "named_mentions": 29,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "SG",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-01"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "SI",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-11-03",
+        "2026-11-14"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "SK",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-05",
+        "2026-11-06"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "SN",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-11-10",
+        "2026-11-21"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "SR",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-14"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "ST",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-25"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "SV",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-20"
+      ],
+      "named_mentions": 48,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "TG",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-11-25"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "TJ",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-17"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "TL",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-24"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "TN",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-10"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "TT",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-19",
+        "2026-11-28"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "UG",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-11"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "UY",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-01",
+        "2026-11-03",
+        "2026-11-22"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "UZ",
+      "within_priority_inventory": true,
+      "date_reports": [
+        "2026-10-31",
+        "2026-11-12",
+        "2026-11-23"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "WS",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-29"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "ZM",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-16",
+        "2026-11-26"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    },
+    {
+      "country_code": "ZW",
+      "within_priority_inventory": false,
+      "date_reports": [
+        "2026-10-19"
+      ],
+      "named_mentions": 0,
+      "operationally_verified": false,
+      "approved_for_publication": false
+    }
+  ]
+}

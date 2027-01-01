@@ -1,0 +1,125 @@
+[
+  {
+    "id": "modulo-17-01",
+    "iso2": "IR",
+    "zona": "Teherán",
+    "manana": [
+      "ir-teheran-palacio-golestan"
+    ],
+    "tarde": [],
+    "tarde_texto": "Libre",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-02",
+    "iso2": "IR",
+    "zona": "Isfahán",
+    "manana": [
+      "ir-isfahan-plaza-meidan-emam"
+    ],
+    "tarde": [
+      "ir-isfahan-mezquita-jameh"
+    ],
+    "tarde_texto": null,
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-03",
+    "iso2": "IR",
+    "zona": "Marvdasht",
+    "manana": [
+      "ir-marvdasht-persepolis"
+    ],
+    "tarde": [],
+    "tarde_texto": "Descanso",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-04",
+    "iso2": "IR",
+    "zona": "Pasargada",
+    "manana": [
+      "ir-pasargada-pasargadae"
+    ],
+    "tarde": [],
+    "tarde_texto": "Libre",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-05",
+    "iso2": "IR",
+    "zona": "Yazd",
+    "manana": [
+      "ir-yazd-ciudad-historica"
+    ],
+    "tarde": [],
+    "tarde_texto": "Libre",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-06",
+    "iso2": "IR",
+    "zona": "Tabriz",
+    "manana": [
+      "ir-tabriz-bazar-historico"
+    ],
+    "tarde": [],
+    "tarde_texto": "Libre",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-07",
+    "iso2": "IQ",
+    "zona": "Hilla",
+    "manana": [
+      "iq-hilla-babilonia"
+    ],
+    "tarde": [],
+    "tarde_texto": "Libre",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-08",
+    "iso2": "IQ",
+    "zona": "Erbil",
+    "manana": [
+      "iq-erbil-ciudadela-de-erbil"
+    ],
+    "tarde": [],
+    "tarde_texto": "Libre",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-09",
+    "iso2": "IQ",
+    "zona": "Hatra",
+    "manana": [
+      "iq-hatra-ciudad-antigua"
+    ],
+    "tarde": [],
+    "tarde_texto": "Descanso",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-10",
+    "iso2": "IQ",
+    "zona": "Samarra",
+    "manana": [
+      "iq-samarra-ciudad-arqueologica"
+    ],
+    "tarde": [],
+    "tarde_texto": "Libre",
+    "ejecutable": false
+  },
+  {
+    "id": "modulo-17-11",
+    "iso2": "IQ",
+    "zona": "Al-Shirqat",
+    "manana": [
+      "iq-al-shirqat-ashur"
+    ],
+    "tarde": [],
+    "tarde_texto": "Libre",
+    "ejecutable": false
+  }
+]

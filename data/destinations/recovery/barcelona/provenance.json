@@ -1,0 +1,100 @@
+{
+  "source": "ZAREVOA_Barcelona_Destination_Intelligence_V2.xlsx",
+  "source_sha256": "301f0be8b7a86ccf7b7e5c6c6ada6f11676f65d9ba575a983fbfa0e8c70e4132",
+  "source_data_status": "prototype_validated; no acreditación de integración en la web vigente",
+  "poi_count": 89,
+  "clusters_count": 20,
+  "profiles_count": 5,
+  "unresolved_cluster_refs": [
+    {
+      "poi_id": "BCN-MOD-002",
+      "cluster_id": "BCN-CL-HISTORIC-CENTER"
+    },
+    {
+      "poi_id": "BCN-GOT-001",
+      "cluster_id": "BCN-CL-HISTORIC-CENTER"
+    },
+    {
+      "poi_id": "BCN-RAV-002",
+      "cluster_id": "BCN-CL-RAVAL-CULTURE"
+    },
+    {
+      "poi_id": "BCN-RAV-003",
+      "cluster_id": "BCN-CL-RAVAL-CULTURE"
+    },
+    {
+      "poi_id": "BCN-RAV-004",
+      "cluster_id": "BCN-CL-RAVAL-CULTURE"
+    },
+    {
+      "poi_id": "BCN-SEA-006",
+      "cluster_id": "BCN-CL-SEAFRONT-EAST"
+    },
+    {
+      "poi_id": "BCN-SEA-007",
+      "cluster_id": "BCN-CL-SEAFRONT-EAST"
+    },
+    {
+      "poi_id": "BCN-MON-001",
+      "cluster_id": "BCN-CL-MONTJUIC"
+    },
+    {
+      "poi_id": "BCN-MON-006",
+      "cluster_id": "BCN-CL-MONTJUIC-FAMILY"
+    },
+    {
+      "poi_id": "BCN-MON-008",
+      "cluster_id": "BCN-CL-MONTJUIC-FAMILY"
+    },
+    {
+      "poi_id": "BCN-MON-010",
+      "cluster_id": "BCN-CL-MONTJUIC-EVENING"
+    },
+    {
+      "poi_id": "BCN-GRA-002",
+      "cluster_id": "BCN-CL-GRACIA-EVENING"
+    },
+    {
+      "poi_id": "BCN-MUS-004",
+      "cluster_id": "BCN-CL-MUSIC"
+    },
+    {
+      "poi_id": "BCN-MUS-005",
+      "cluster_id": "BCN-CL-FORUM"
+    },
+    {
+      "poi_id": "BCN-FOR-001",
+      "cluster_id": "BCN-CL-FORUM"
+    },
+    {
+      "poi_id": "BCN-GAS-001",
+      "cluster_id": "BCN-CL-POBLE-SEC-EVENING"
+    },
+    {
+      "poi_id": "BCN-NGT-001",
+      "cluster_id": "BCN-CL-GRACIA-EVENING"
+    },
+    {
+      "poi_id": "BCN-SPR-001",
+      "cluster_id": "BCN-CL-LES-CORTS"
+    },
+    {
+      "poi_id": "BCN-EXC-004",
+      "cluster_id": "BCN-CL-DAYTRIP-GAUDI"
+    },
+    {
+      "poi_id": "BCN-EXC-005",
+      "cluster_id": "BCN-CL-DAYTRIP-PENEDES"
+    },
+    {
+      "poi_id": "BCN-ACT-001",
+      "cluster_id": "BCN-CL-ACTIVE"
+    },
+    {
+      "poi_id": "BCN-ACT-003",
+      "cluster_id": "BCN-CL-PHOTOGRAPHY"
+    }
+  ],
+  "publication_enabled": false,
+  "notes": "Conservar referencias originales sin inventar agrupaciones. Perfiles de validación ficticios del piloto; duraciones, reservas y bandas de presupuesto son parámetros históricos, no información dinámica comprobada."
+}
