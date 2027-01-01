@@ -27,3 +27,7 @@ Próximo lote: recuperar originales restantes, eliminar duplicidades por identif
 ## Actualización posterior del 1 de enero
 
 La recuperación adicional por filas de conversación cubre los informes 7–10 y 18–19 de diciembre (86 registros). Las cifras anteriores describen el corte inicial; los paquetes originales siguen sin localizarse. Para el nuevo corte, 276 candidatos y 115/127 Estados con evidencia histórica, ver [RECUPERACION-INFORMES-2027-01-01.md](RECUPERACION-INFORMES-2027-01-01.md). No equivale a integración productiva.
+
+## Regularización de octubre y noviembre (1 de enero)
+
+Se ha creado el registro de 61 jornadas y un primer lote nominal/temático de recuperación de los dos meses. Consultar [RECUPERACION-OCT-NOV-2026.md](RECUPERACION-OCT-NOV-2026.md). El overlay más reciente es 119/127 con evidencia histórica (no implementación); 658 menciones adicionales de archivo no se suman a los 276 candidatos normalizados. La recuperación nominal de las jornadas restantes y los archivos originales continúa pendiente.

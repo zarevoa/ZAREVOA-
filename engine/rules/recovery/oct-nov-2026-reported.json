@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "recovered_on": "2027-01-01",
+  "status": "archival_reported_only_not_runtime_registry",
+  "reported_labels": [
+    {
+      "id": "seasonal_identity_switch",
+      "source_date": "2026-10-01",
+      "source_report_utc": "2026-10-01T19:53:25Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": "Cambia ranking de POI, duración recomendada y composición del itinerario."
+    },
+    {
+      "id": "gateway_directionality",
+      "source_date": "2026-10-01",
+      "source_report_utc": "2026-10-01T19:53:25Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": "Varía el valor según dirección de llegada."
+    },
+    {
+      "id": "scenic_route_value",
+      "source_date": "2026-10-01",
+      "source_report_utc": "2026-10-01T19:53:25Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": "Asigna valor experiencial a desplazamientos panorámicos."
+    },
+    {
+      "id": "remote_access_chain",
+      "source_date": "2026-10-02",
+      "source_report_utc": "2026-10-02T19:37:44Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "thematic_density_control",
+      "source_date": "2026-10-02",
+      "source_report_utc": "2026-10-02T19:37:44Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "route_as_experience",
+      "source_date": "2026-10-02",
+      "source_report_utc": "2026-10-02T19:37:44Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "heritage_city_depth",
+      "source_date": "2026-10-03",
+      "source_report_utc": "2026-10-03T19:54:06Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "mobility_mode_as_profile",
+      "source_date": "2026-10-03",
+      "source_report_utc": "2026-10-03T19:54:06Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "mountain_network_dependency",
+      "source_date": "2026-10-03",
+      "source_report_utc": "2026-10-03T19:54:06Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "permit_anchor",
+      "source_date": "2026-10-04",
+      "source_report_utc": "2026-10-04T19:23:43Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "lake_circuit_optimizer",
+      "source_date": "2026-10-04",
+      "source_report_utc": "2026-10-04T19:23:43Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "seasonal_destination_weight",
+      "source_date": "2026-10-04",
+      "source_report_utc": "2026-10-04T19:23:43Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "historical_emotional_pacing",
+      "source_date": "2026-10-05",
+      "source_report_utc": "2026-10-05T19:42:33Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "vertical_transport_dependency",
+      "source_date": "2026-10-05",
+      "source_report_utc": "2026-10-05T19:42:33Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "gateway_transport_choice",
+      "source_date": "2026-10-05",
+      "source_report_utc": "2026-10-05T19:42:33Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "access_reliability_score",
+      "source_date": "2026-10-06",
+      "source_report_utc": "2026-10-06T19:17:15Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "administrative_dependency",
+      "source_date": "2026-10-06",
+      "source_report_utc": "2026-10-06T19:17:15Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "experience_substitution",
+      "source_date": "2026-10-06",
+      "source_report_utc": "2026-10-06T19:17:15Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "cultural_process_value",
+      "source_date": "2026-10-07",
+      "source_report_utc": "2026-10-07T19:56:24Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    },
+    {
+      "id": "consumption_transport_conflict",
+      "source_date": "2026-10-07",
+      "source_report_utc": "2026-10-07T19:56:24Z",
+      "already_in_september_reported_registry": false,
+      "source_type": "conversation_report",
+      "status": "reported_candidate_only",
+      "enabled": false,
+      "implemented": null,
+      "definition": null
+    }
+  ],
+  "reported_theme_summaries": [
+    {
+      "date": "2026-10-08",
+      "source_report_utc": "2026-10-08T19:57:07Z",
+      "topics": [
+        "separar patrimonio y naturaleza",
+        "validar fechas de eventos estacionales",
+        "estancias mínimas remotas"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-10-09",
+      "source_report_utc": "2026-10-09T19:44:57Z",
+      "topics": [
+        "mareas",
+        "meteorología",
+        "estancias mínimas insulares",
+        "operadores autorizados"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-10-10",
+      "source_report_utc": "2026-10-10T19:24:02Z",
+      "topics": [
+        "seguridad marina",
+        "transporte a yacimientos",
+        "calor y recintos religiosos",
+        "desierto",
+        "reservas locales",
+        "selección por perfil"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-10-11",
+      "source_report_utc": "2026-10-11T19:54:09Z",
+      "topics": [
+        "permisos vinculados a sectores",
+        "senderos costeros",
+        "carreteras rurales",
+        "avistamientos no garantizados",
+        "seguridad y operadores acuáticos"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-10-12",
+      "source_report_utc": "2026-10-12T19:58:32Z",
+      "topics": [
+        "conexiones insulares",
+        "operadores marítimos",
+        "áreas protegidas",
+        "retornos de senderos",
+        "playas"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-10-15",
+      "source_report_utc": "2026-10-15T20:10:37Z",
+      "topics": [
+        "reservas de museos",
+        "parques estacionales",
+        "transporte marítimo",
+        "observación de fauna",
+        "seguridad de deportes de aventura",
+        "alternativas de itinerario"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-10-17",
+      "source_report_utc": "2026-10-17T20:08:33Z",
+      "topics": [
+        "reserva/cupo del Hipogeo de Ħal Saflieni",
+        "reserva QR y transporte Blue Lagoon/Comino",
+        "ferries y condiciones marítimas",
+        "Haftkul según camino y tiempo",
+        "permisos y seguridad GBAO",
+        "9 registros GBAO bloqueados en el informe, no verificados"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-10-20",
+      "source_report_utc": "2026-10-20T20:10:13Z",
+      "topics": [
+        "traslados nocturnos",
+        "corrientes marinas",
+        "excursiones volcánicas",
+        "protección arqueológica",
+        "altitud",
+        "carreteras de montaña",
+        "permisos",
+        "operadores",
+        "actividades comunitarias",
+        "seguridad en playas",
+        "viajes interurbanos nocturnos",
+        "actividades remotas"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-10-22",
+      "source_report_utc": "2026-10-22T19:51:57Z",
+      "topics": [
+        "validación de reservas",
+        "acceso a volcanes",
+        "ferries",
+        "carreteras",
+        "seguridad",
+        "actividades acuáticas",
+        "protección ambiental"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-11-03",
+      "source_report_utc": "2026-11-03T19:13:29Z",
+      "topics": [
+        "cuevas con entradas horarias",
+        "alternativas meteorológicas alpinas"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-11-04",
+      "source_report_utc": "2026-11-04T19:48:59Z",
+      "topics": [
+        "ferris insulares",
+        "clima",
+        "luz diurna",
+        "agrupación geográfica",
+        "visitas guiadas",
+        "estacionalidad",
+        "horarios",
+        "traslados interurbanos"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-11-26",
+      "source_report_utc": "2026-11-26T19:17:45Z",
+      "topics": [
+        "estacionalidad",
+        "traslados",
+        "edad",
+        "guías",
+        "clima",
+        "transporte",
+        "reservas"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-11-28",
+      "source_report_utc": "2026-11-28T19:19:17Z",
+      "topics": [
+        "bases separadas Trinidad y Tobago",
+        "comprobar conexiones aéreas y marítimas",
+        "navegación",
+        "lluvia",
+        "excursiones guiadas",
+        "exterior en horas de menor calor en Kuwait",
+        "horarios religiosos",
+        "ferris y acceso arqueológico"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    },
+    {
+      "date": "2026-11-29",
+      "source_report_utc": "2026-11-29T19:21:41Z",
+      "topics": [
+        "senderismo y exigencia",
+        "lluvias y crecidas",
+        "condiciones marítimas",
+        "logística de Carriacou",
+        "huracanes"
+      ],
+      "status": "summary_of_reported_topics_not_rule_definitions",
+      "enabled": false,
+      "implemented": null
+    }
+  ]
+}
